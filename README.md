@@ -42,3 +42,25 @@ This system has two main parts:
 - Viber Chat API
 
 ---
+## ⚙️ How It Works
+
+### 1. Data Collection
+- `fetch_weather.py` sends API requests to Open-Meteo
+- Loops through all districts of Nepal
+- Extracts temperature & rainfall data
+
+### 2. Data Storage
+- Collected data is saved into a CSV file
+- Each row contains district-wise weather info
+
+### 3. Automation
+- Weather summary message is generated
+- Data is formatted into readable text
+
+### 4. Viber Messaging
+- Automated message is sent to Viber channel using API
+
+### 5. Data Usage
+- `app.py` reads stored dataset for processing or display
+
+---
